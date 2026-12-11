@@ -16,7 +16,7 @@
 
 ---
 
-## `01 // WHOAMI`
+## `01 // WHO AM I`
 
 ```text
 > identity: UnauthorizedArchitect
